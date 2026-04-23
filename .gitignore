@@ -1,0 +1,4 @@
+env-dc/
+infra/.terraform/
+infra/terraform.tfstate*
+infra/terraform.tfvars
